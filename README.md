@@ -211,65 +211,6 @@ transparent, and easy to check.
 Your goal is to determine which combination of prompting technique + 
 platform provides the best summary in terms of: 
 
-# ChatGPT (GPT-4.5) 
-Accuracy: High 
-Captures key concepts like decentralization, immutability, and applications 
-beyond cryptocurrency. 
-Coherence: Very High 
-Well-structured and logically flows from explanation to examples; suitable 
-for student comprehension. 
-Simplicity: Excellent 
-Uses relatable metaphors (e.g., digital notebook), making technical terms 
-digestible for undergrads. 
-Speed: Fast 
-Returns a high-quality summary within seconds. 
-User Experience: Excellent 
-Interface is user-friendly, and output feels tailored and polished for the 
-educational context. 
-
-# Gemini (Google) 
-Accuracy: High 
-Covers fundamental aspects like block linking and security features; slight 
-underemphasis on real-world use cases. 
-Coherence: High 
-Flows well but occasionally feels more generic than student-tailored. 
-Simplicity: Good 
-Clear language, though explanations may lack the creativity or analogies 
-found in ChatGPT. 
-Speed: Very Fast 
-Delivers output nearly instantly. 
-User Experience: Good 
-Efficient but lacks customization depth; output may feel “template-like” at 
-times. 
-
-# Claude (Anthropic) 
-Accuracy: High 
-Includes all essential components: block structure, decentralization, 
-real-world applications. 
-Coherence: Very High 
-Summary reads smoothly and logically connects ideas for a student 
-audience. 
-Simplicity: Excellent 
-Uses analogies and clear language very effectively, second only to ChatGPT. 
-Speed: Moderate to Fast 
-Slightly slower than Gemini or ChatGPT but still prompt. 
-User Experience: Very Good 
-Friendly tone and human-like responses, though interface feels less refined 
-than ChatGPT's. 
-
-# Copilot (Microsoft) 
-Accuracy: Moderate to High 
-Hits basic points but can miss nuances or provide repetitive phrasing. 
-Coherence: Moderate 
-The structure is serviceable, but transitions can feel mechanical. 
-Simplicity: Good 
-Language is simple, but lacks depth or creative explanation. 
-Speed: Fast 
-Fast generation time, similar to ChatGPT. 
-User Experience: Fair 
-Integrated into developer tools, not ideal for educational use cases; lacks 
-interactivity. 
-
 
 # ALGORITHM (Methodology) 
 Preparation: 
@@ -298,11 +239,4 @@ Result for the execution:
 
 
 # RESULT: 
-Thus 
-Cross-Platform-Prompting-Evaluating-Diverse-Techniques-in-AI-Powered-Tex
- t-Summarization is executed successfully
-
-
-
-
-
+Thus Cross-Platform-Prompting-Evaluating-Diverse-Techniques-in-AI-Powered-Text-Summarization is executed successfully
